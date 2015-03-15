@@ -25,13 +25,16 @@
 ![Signed document preview](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/wordSigned.png)
           * At the bottom left of the page
           * Custom position (enter X and Y positions)
-          * In a field (for PDF editable with named field) https://alfresco-plugins.googlecode.com/svn/images/pdfSigned.png
+          * In a field (for PDF editable with named field)
+![PDF signed document preview](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/pdfSigned.png)
   * Add the signature picture (or not) (for example the hand signature picture)
 
 ### Features ###
   * **User dashboard dashlet to :**
-      * View the signature information (with certificate status) https://alfresco-plugins.googlecode.com/svn/images/dashlet.png
-          * Create or modify the signature (certificate and picture): the key file is encrypted and protected with a random secret key https://alfresco-plugins.googlecode.com/svn/images/createModifySignature.png
+      * View the signature information (with certificate status)
+![Signature properties dashlet](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/dashlet.png)
+          * Create or modify the signature (certificate and picture): the key file is encrypted and protected with a random secret key 
+![Create/modifiy signature](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/createModifySignature.png)
       * View all signed documents with filters on
           * The person who has signed the document
               * Current user
@@ -40,23 +43,30 @@
           * The signature date
               * In the last 7 days
               * In the last 14 days
-              * In the last 28 days https://alfresco-plugins.googlecode.com/svn/images/dashlet_list.png
-  * **Digital sign via Share interface** https://alfresco-plugins.googlecode.com/svn/images/signDocument.png https://alfresco-plugins.googlecode.com/svn/images/multipleSign.png
-      * "Popin" to enter all signing informations https://alfresco-plugins.googlecode.com/svn/images/signDocument2.png https://alfresco-plugins.googlecode.com/svn/images/signDocument3.png
+              * In the last 28 days 
+![Signed documents dashlet](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/dashlet_list.png)
+  * **Digital sign via Share interface** 
+![Sign a document](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/signDocument.png) ![Sign multiple documents](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/multipleSign.png)
+      * "Popin" to enter all signing informations 
+![Signing popup](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/signDocument2.png) ![Signing popup 2](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/signDocument3.png)
+https://alfresco-plugins.googlecode.com/svn/images/ https://alfresco-plugins.googlecode.com/svn/images/
       * Digital sign via calling Web Script (URL : POST /api/digitalSigning/sign)*
           * Use case example : called by a remote application
               * Digital sign via !JavaScript API (API name : digitalSigning)*
           * Use case example : sign a document during a workflow step
               * Digital sign via !JavaScript action(Action name : !DigitalSigning)*
           * Use case example : automatically sign a document when document are added in a folder (content rule)
-  * **Signing indicator** https://alfresco-plugins.googlecode.com/svn/images/indicator.png
+  * **Signing indicator**
+![Signing indicator](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/indicator.png)
   * **Email notification on signing key expiration**
       * Each user can choose the notification trigger
           * one month before expiration
           * tree months before expiration
           * six months before expiration
-          * no expiration notification https://alfresco-plugins.googlecode.com/svn/images/chooseNotificationTrigger.png
-      * Email content lang adapted to user language https://alfresco-plugins.googlecode.com/svn/images/keyNotificationEmail.png
+          * no expiration notification
+![Notification trigger](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/chooseNotificationTrigger.png)
+      * Email content lang adapted to user language
+![Notification email](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/keyNotificationEmail.png)
 
 ### Available language ###
   * English
