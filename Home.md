@@ -28,7 +28,7 @@
   * Add the signature picture (or not) (for example the hand signature picture)
 
 ### Features ###
-  * ** User dashboard dashlet to : **
+  * **User dashboard dashlet to :**
       * View the signature information (with certificate status) https://alfresco-plugins.googlecode.com/svn/images/dashlet.png
           * Create or modify the signature (certificate and picture): the key file is encrypted and protected with a random secret key https://alfresco-plugins.googlecode.com/svn/images/createModifySignature.png
       * View all signed documents with filters on
@@ -40,7 +40,7 @@
               * In the last 7 days
               * In the last 14 days
               * In the last 28 days https://alfresco-plugins.googlecode.com/svn/images/dashlet_list.png
-  * ** Digital sign via Share interface ** https://alfresco-plugins.googlecode.com/svn/images/signDocument.png https://alfresco-plugins.googlecode.com/svn/images/multipleSign.png
+  * **Digital sign via Share interface** https://alfresco-plugins.googlecode.com/svn/images/signDocument.png https://alfresco-plugins.googlecode.com/svn/images/multipleSign.png
       * "Popin" to enter all signing informations https://alfresco-plugins.googlecode.com/svn/images/signDocument2.png https://alfresco-plugins.googlecode.com/svn/images/signDocument3.png
       * Digital sign via calling Web Script (URL : POST /api/digitalSigning/sign)*
           * Use case example : called by a remote application
@@ -48,8 +48,8 @@
           * Use case example : sign a document during a workflow step
               * Digital sign via !JavaScript action(Action name : !DigitalSigning)*
           * Use case example : automatically sign a document when document are added in a folder (content rule)
-  * ** Signing indicator ** https://alfresco-plugins.googlecode.com/svn/images/indicator.png
-  * ** Email notification on signing key expiration **
+  * **Signing indicator** https://alfresco-plugins.googlecode.com/svn/images/indicator.png
+  * **Email notification on signing key expiration**
       * Each user can choose the notification trigger
           * one month before expiration
           * tree months before expiration
