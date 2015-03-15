@@ -49,7 +49,6 @@
 ![Sign a document](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/signDocument.png) ![Sign multiple documents](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/multipleSign.png)
       * "Popin" to enter all signing informations 
 ![Signing popup](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/signDocument2.png) ![Signing popup 2](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/signDocument3.png)
-https://alfresco-plugins.googlecode.com/svn/images/ https://alfresco-plugins.googlecode.com/svn/images/
       * Digital sign via calling Web Script (URL : POST /api/digitalSigning/sign)*
           * Use case example : called by a remote application
               * Digital sign via !JavaScript API (API name : digitalSigning)*
