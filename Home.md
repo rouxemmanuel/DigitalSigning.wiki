@@ -75,9 +75,7 @@ Alfresco and Share AMPs.
         * Alfresco AMP : https://alfresco-plugins.googlecode.com/svn/realeses/digitalSigningAlfresco.amp
         * Share AMP : https://alfresco-plugins.googlecode.com/svn/realeses/digitalSigningShare.amp
     * Build from GitHub
-        * Checkout source form SVN
-            * svn checkout https://alfresco-plugins.googlecode.com/svn/trunk/DigitalSigningAlfresco/
-            * svn checkout https://alfresco-plugins.googlecode.com/svn/trunk/DigitalSigningShare/
+        * https://github.com/rouxemmanuel/DigitalSigning.git
         * Create AMPs
             * Alfresco AMP
                 * cd "DigitalSigningAlfresco"
