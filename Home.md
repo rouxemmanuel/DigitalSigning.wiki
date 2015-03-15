@@ -22,7 +22,7 @@
           * At the top right of the page
           * At the top left of the page
           * At the bottom right of the page
-![Signed document preview](https://alfresco-plugins.googlecode.com/svn/images/wordSigned.png)
+![Signed document preview](rouxemmanuel.github.com/repository/image/wikiDigitalSigningImages/wordSigned.png)
           * At the bottom left of the page
           * Custom position (enter X and Y positions)
           * In a field (for PDF editable with named field) https://alfresco-plugins.googlecode.com/svn/images/pdfSigned.png
