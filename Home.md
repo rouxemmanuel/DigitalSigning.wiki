@@ -1,10 +1,8 @@
-Welcome to the DigitalSigning wiki!
+# Welcome to the DigitalSigning wiki!
+## Presentation
+**License** : Creative Commons by-nc-sa
 
-=Plugins for Alfresco=
-*License* : Creative Commons by-nc-sa
-
-==Digital Signing==
-   ===Alfresco Digital Signing plugin===
+### Alfresco Digital Signing plugin ###
   * Digital sign documents with certificate
     ** Sign PDF documents
     ** Signed documents convert in PDF/A-1 format
