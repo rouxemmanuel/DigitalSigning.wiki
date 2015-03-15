@@ -81,8 +81,8 @@ Alfresco and Share AMPs.
 ### Installation ###
 * Get binaries
     * Direct download
-        * Alfresco AMP : https://alfresco-plugins.googlecode.com/svn/realeses/digitalSigningAlfresco.amp
-        * Share AMP : https://alfresco-plugins.googlecode.com/svn/realeses/digitalSigningShare.amp
+        * Alfresco AMP : https://github.com/rouxemmanuel/images/blob/master/realeses/digitalSigningAlfresco.amp?raw=true
+        * Share AMP : https://github.com/rouxemmanuel/images/blob/master/realeses/digitalSigningShare.amp?raw=true
     * Build from GitHub
         * https://github.com/rouxemmanuel/DigitalSigning.git
         * Create AMPs
