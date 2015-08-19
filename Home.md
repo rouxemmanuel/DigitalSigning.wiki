@@ -70,6 +70,7 @@
 ### Available language ###
   * English
   * French
+  * Spanish
 
 ### Compatibility ###
   * Alfresco Community 4.0+
