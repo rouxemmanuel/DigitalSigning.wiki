@@ -6,5 +6,6 @@
 * New indicator of signed documents
 ![Signed documents indicator](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/indicator.png)
 * New layout of signature
+
 ![Signagture layout](https://github.com/rouxemmanuel/images/blob/master/wikiDigitalSigningImages/signatureLayout.png)
 * Disable signing action on already signed documents
