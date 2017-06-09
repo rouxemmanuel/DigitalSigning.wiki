@@ -4,7 +4,7 @@
 
 ### Alfresco Digital Signing plugin ###
   * Digital sign documents with certificate
-      * Sign PDF documents
+      * Sign PDF documents and XML (in two modes : embedded or on dedicated XML file)
       * Signed documents convert in PDF/A-1 format
       * Sign all documents transformable in PDF (the plugin first converts document in PDF)
       * Sign multiple documents in one action (action on selected doculents) 
